@@ -11,6 +11,6 @@ cargo run
 deactivate && rm -rf .venv
 uv venv --python 3.14
 source .venv/bin/activate
-uv pip install vendor/bpy-5.0.0-cp313-cp313-manylinux_2_34_x86_64.whl --force-reinstall
+uv pip install vendor/bpy-5.0.0-cp314-cp314-manylinux_2_34_x86_64.whl --force-reinstall
 cargo run
 ```
